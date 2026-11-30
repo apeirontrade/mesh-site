@@ -1,0 +1,42 @@
+/* Static pages (terms, privacy, copyright): same night sky as the app.
+   Pages stopgap: no report.html (that POST needs the app origin). */
+@font-face { font-family: "Space Grotesk"; src: url("fonts/space-grotesk-latin-wght-normal.woff2") format("woff2-variations"); font-weight: 300 700; font-display: swap; }
+:root { color-scheme: dark; --ink:#ffffff; --muted:#ddd6ff; --line:rgba(214,198,255,.34); --accent:#8ff6ff; --accent-ink:#12082e; --magenta:#ff6be3; --danger:#ff9bb0; --danger-bg:rgba(255,79,109,.16); --warn:#ffd98a; --warn-bg:rgba(255,200,71,.14);
+  --grad: linear-gradient(110deg, #4af2ff 0%, #c2acff 45%, #ff8ff0 75%, #ffe07a 100%);
+  --display: "Space Grotesk", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { background: #1a0c50; }
+body { margin:0; min-height:100vh; color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  background:
+    radial-gradient(62% 48% at 10% 6%, rgba(168,120,255,.7), transparent 64%),
+    radial-gradient(52% 44% at 90% 12%, rgba(255,107,227,.55), transparent 64%),
+    radial-gradient(58% 48% at 74% 94%, rgba(74,242,255,.45), transparent 64%),
+    radial-gradient(44% 36% at 6% 90%, rgba(255,211,92,.32), transparent 64%),
+    linear-gradient(160deg, #24105e 0%, #1a0c50 38%, #142a78 100%);
+  background-attachment: fixed; }
+main { max-width: 700px; margin: 0 auto; padding: 24px 16px 64px; }
+a { color: var(--accent); }
+h1 { font: 800 32px/1.15 var(--display); letter-spacing: -.03em; margin: 8px 0 6px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+h2 { font: 700 19px var(--display); margin: 28px 0 8px; }
+p, li { color: var(--ink); }
+li::marker { color: var(--magenta); }
+code { background: rgba(255,255,255,.1); padding: 1px 5px; border-radius: 6px; }
+.muted { color: var(--muted); font-size: 15px; }
+.logo { display:flex; align-items:center; gap:8px; font: 800 21px var(--display); color:var(--ink); text-decoration:none; }
+.logo svg { width: 28px; height: 28px; filter: drop-shadow(0 0 8px rgba(126,240,255,.55)); }
+nav.top { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; padding-bottom:14px; border-bottom:1px solid var(--line); margin-bottom:18px; font-size:14px; }
+nav.top span a { margin-left: 12px; color: var(--muted); }
+.card { background: linear-gradient(180deg, rgba(104,76,214,.46), rgba(58,36,150,.42)); border:1px solid var(--line); border-radius:20px; padding:18px; margin:14px 0; box-shadow: 0 1px 0 rgba(255,255,255,.18) inset, 0 14px 40px rgba(20,6,70,.35); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+label { display:block; font-weight:700; font-size:14px; margin:14px 0 5px; }
+input, select, textarea { width:100%; font:inherit; color:var(--ink); background:rgba(30,16,92,.42); border:1px solid var(--line); border-radius:14px; padding:10px 12px; }
+select option { background: #2a1a72; }
+textarea { min-height: 110px; resize: vertical; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: #4af2ff; box-shadow: 0 0 0 3px rgba(74,242,255,.18); }
+.check { display:flex; gap:10px; align-items:flex-start; font-size:15px; margin:14px 0; }
+.check input { width:auto; margin-top:5px; accent-color: var(--magenta); }
+button { font: 700 15px var(--display); cursor:pointer; background:var(--grad); color:var(--accent-ink); border:0; border-radius:999px; padding:11px 20px; margin-top:16px; box-shadow: 0 8px 26px rgba(255,107,227,.35); }
+button:disabled { opacity:.5; cursor:default; }
+.ok { background: rgba(180,255,122,.14); color:#c9ffa0; border:1px solid rgba(180,255,122,.35); border-radius:14px; padding:12px; margin-top:14px; font-weight:600; }
+.err { background:var(--danger-bg); color:var(--danger); border:1px solid rgba(255,92,140,.35); border-radius:14px; padding:12px; margin-top:14px; }
+.todo { background:var(--warn-bg); color:var(--warn); border:1px solid rgba(255,200,71,.3); border-radius:12px; padding:8px 12px; font-size:14px; }
+footer { color:var(--muted); font-size:13px; border-top:1px solid var(--line); margin-top:32px; padding-top:14px; }
