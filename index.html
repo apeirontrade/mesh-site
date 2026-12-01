@@ -90,7 +90,8 @@ h1 em { font-style: normal; background: var(--grad); -webkit-background-clip: te
 .beats { margin: 0 0 18px; padding-left: 1.2em; color: var(--muted); font-size: 15.5px; line-height: 1.45; }
 .beats li { margin: 0 0 8px; }
 .beats a { color: var(--ink); }
-.via { display: inline-block; margin: 0 0 16px; font: 700 13.5px var(--display); padding: 6px 12px; border-radius: 999px; background: rgba(74, 242, 255, 0.14); border: 1px solid rgba(74, 242, 255, 0.4); color: var(--accent); }
+.via { display: none; margin: 0 0 16px; font: 700 13.5px var(--display); padding: 6px 12px; border-radius: 999px; background: rgba(74, 242, 255, 0.14); border: 1px solid rgba(74, 242, 255, 0.4); color: var(--accent); }
+.via:not([hidden]) { display: inline-block; }
 .ctas { display: flex; gap: 10px; flex-wrap: wrap; }
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 999px; font: 700 16px var(--display); text-decoration: none; color: var(--ink); border: 1px solid rgba(224, 210, 255, 0.55); background: rgba(255, 255, 255, 0.1); }
 .btn.primary { background: var(--grad); background-size: 160% 100%; color: var(--accent-ink); border-color: transparent; box-shadow: 0 10px 30px rgba(255, 107, 227, 0.4); animation: shimmer 6s ease-in-out infinite alternate; }
